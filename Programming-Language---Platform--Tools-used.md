@@ -8,7 +8,7 @@
 ## Angular
 ## Bootstrap
 
-#Platform
+# Platform
 ## Ubuntu 20.04
 ## OpenJDK 17
 ## Tomcat 9
